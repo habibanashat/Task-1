@@ -1,0 +1,558 @@
+/* ---------------------------------------------
+   Readability refinements
+   Loaded last so information stays comfortably
+   legible without losing the compact dashboard.
+--------------------------------------------- */
+
+/* Navigation and chrome */
+.workspace-info strong {
+  font-size: 12px;
+}
+
+.workspace-info small {
+  font-size: 10px;
+}
+
+.sidebar-section-label {
+  font-size: 10px;
+}
+
+.sidebar-nav-link {
+  font-size: 13px;
+}
+
+.sidebar-count {
+  font-size: 10px;
+}
+
+.sidebar-label {
+  font-size: 12px;
+}
+
+.sidebar-label-count {
+  font-size: 10.5px;
+}
+
+.sprint-card-heading {
+  font-size: 11px;
+}
+
+.sprint-card-heading strong {
+  font-size: 11px;
+}
+
+.sprint-card p {
+  font-size: 10px;
+}
+
+.sprint-link {
+  font-size: 10px;
+}
+
+.sidebar-account-copy strong {
+  font-size: 11.5px;
+}
+
+.sidebar-account-copy small {
+  font-size: 9.5px;
+}
+
+.global-search input {
+  font-size: 12px;
+}
+
+.topbar-breadcrumb {
+  font-size: 12px;
+}
+
+.notification-item-copy strong {
+  font-size: 11px;
+}
+
+.notification-item-copy small {
+  font-size: 10px;
+}
+
+.popover-header strong {
+  font-size: 13px;
+}
+
+.popover-header span,
+
+.profile-menu-list button,
+.sidebar-account-menu button {
+  font-size: 11px;
+}
+
+/* Page headers */
+.page-eyebrow {
+  font-size: 10px;
+}
+
+.page-subtitle {
+  font-size: 13px;
+}
+
+.section-heading-row p {
+  font-size: 11px;
+}
+
+.section-badge {
+  font-size: 9.5px;
+}
+
+/* Statistics */
+.stat-label {
+  font-size: 11px;
+}
+
+.stat-value {
+  font-size: 26px;
+}
+
+.stat-meta {
+  font-size: 9.5px;
+}
+
+/* Filtering and results */
+.filter-bar-label {
+  font-size: 11px;
+}
+
+.filter-select {
+  height: 31px;
+  font-size: 10.5px;
+}
+
+.inline-search input {
+  font-size: 11px;
+}
+
+.results-count {
+  font-size: 10.5px;
+}
+
+.reset-filters {
+  font-size: 10px;
+}
+
+/* Kanban */
+.column-title-wrap h2 {
+  font-size: 12.5px;
+}
+
+.column-count {
+  font-size: 9px;
+}
+
+.add-task-inline {
+  font-size: 10.5px;
+}
+
+.task-card-title {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.task-card-description {
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.priority-badge {
+  height: 20px;
+  font-size: 9.5px;
+}
+
+.completed-pill {
+  height: 20px;
+  font-size: 9px;
+}
+
+.label-chip {
+  height: 19px;
+  max-width: 130px;
+  font-size: 9px;
+}
+
+.more-labels {
+  font-size: 9px;
+}
+
+.task-deadline {
+  height: 21px;
+  font-size: 9.5px;
+}
+
+.task-menu-label {
+  font-size: 8.5px;
+}
+
+.task-actions-menu button {
+  min-height: 30px;
+  font-size: 10.5px;
+}
+
+.empty-state h3 {
+  font-size: 13.5px;
+}
+
+.empty-state p {
+  font-size: 11px;
+}
+
+.empty-state-compact h3 {
+  font-size: 11.5px;
+}
+
+.empty-state-compact p {
+  font-size: 10px;
+}
+
+/* Task table */
+.app-table {
+  font-size: 11px;
+}
+
+.app-table > thead > tr > th {
+  font-size: 8.5px;
+}
+
+.table-task-title {
+  font-size: 11.5px;
+}
+
+.table-task-description {
+  font-size: 9.5px;
+}
+
+.inline-status-select {
+  height: 27px;
+  font-size: 9.5px;
+}
+
+.table-deadline-main {
+  font-size: 10px;
+}
+
+.table-deadline-sub {
+  font-size: 8.5px;
+}
+
+.table-assignee {
+  font-size: 10px;
+}
+
+.tasks-table-footer {
+  font-size: 10px;
+}
+
+.task-summary-item {
+  font-size: 10.5px;
+}
+
+.task-summary-item strong {
+  font-size: 11px;
+}
+
+.tasks-table-header h2 {
+  font-size: 15px;
+}
+
+.tasks-table-header p {
+  font-size: 10.5px;
+}
+
+/* Forms and dialogs */
+.modal-subtitle {
+  font-size: 11.5px;
+}
+
+.form-field label,
+.field-label {
+  font-size: 11.5px;
+}
+
+.app-input {
+  font-size: 12.5px;
+}
+
+.field-hint,
+.field-error,
+.field-warning {
+  font-size: 9.5px;
+}
+
+.character-count {
+  font-size: 9px;
+}
+
+.choice-button {
+  font-size: 10.5px;
+}
+
+.status-choice-button {
+  font-size: 9.5px;
+}
+
+.assignee-choice {
+  font-size: 9.5px;
+}
+
+.date-shortcut {
+  font-size: 9.5px;
+}
+
+.tag-input-wrap input {
+  font-size: 11px;
+}
+
+.selected-tag {
+  font-size: 9.5px;
+}
+
+.tag-suggestion {
+  font-size: 9.5px;
+}
+
+.label-optional {
+  font-size: 9px;
+}
+
+
+/* Calendar */
+.calendar-toolbar p {
+  font-size: 10.5px;
+}
+
+.calendar-weekdays span {
+  font-size: 9px;
+}
+
+.calendar-day-number {
+  font-size: 10.5px;
+}
+
+.calendar-task {
+  height: 20px;
+  font-size: 8.5px;
+}
+
+.calendar-more-tasks {
+  font-size: 8.5px;
+}
+
+.calendar-footer {
+  font-size: 9.5px;
+}
+
+.agenda-task-copy strong {
+  font-size: 11.5px;
+}
+
+.agenda-task-copy small {
+  font-size: 9.5px;
+}
+
+.calendar-agenda-heading {
+  font-size: 9.5px;
+}
+
+.radar-task > strong {
+  font-size: 10.5px;
+}
+
+.radar-date {
+  font-size: 8.5px;
+}
+
+.radar-task-footer {
+  font-size: 8.5px;
+}
+
+.side-card-action {
+  font-size: 10px;
+}
+
+.focus-card p {
+  font-size: 10px;
+}
+
+.card-eyebrow {
+  font-size: 8.5px;
+}
+
+/* Analytics */
+.analytics-card-header p {
+  font-size: 10px;
+}
+
+.analytics-card-header h2 {
+  font-size: 13.5px;
+}
+
+.chart-summary > span {
+  font-size: 10.5px;
+}
+
+.chart-summary > span small {
+  font-size: 9.5px;
+}
+
+.chart-summary-badge {
+  font-size: 9px !important;
+}
+
+.bar-chart-label {
+  font-size: 8px;
+}
+
+.bar-value {
+  font-size: 8.5px;
+}
+
+.range-toggle button {
+  font-size: 9px;
+}
+
+.donut-center span {
+  font-size: 9px;
+}
+
+.donut-legend-row {
+  font-size: 10px;
+}
+
+.legend-count {
+  font-size: 10px;
+}
+
+.legend-percent {
+  font-size: 9px;
+}
+
+.priority-bar-label {
+  font-size: 10px;
+}
+
+.priority-bar-heading strong {
+  font-size: 11px;
+}
+
+.priority-card-footer {
+  font-size: 9px;
+}
+
+.team-member-info strong {
+  font-size: 10.5px;
+}
+
+.team-member-info small {
+  font-size: 9px;
+}
+
+.team-member-stats strong {
+  font-size: 11px;
+}
+
+.team-member-stats small,
+.team-member-bar-label {
+  font-size: 8px;
+}
+
+.team-card-footer {
+  font-size: 9px;
+}
+
+.attention-copy strong {
+  font-size: 10.5px;
+}
+
+.attention-copy small {
+  font-size: 9px;
+}
+
+.attention-complete strong {
+  font-size: 11px;
+}
+
+.attention-complete p {
+  font-size: 9.5px;
+}
+
+/* Toast */
+.app-toast {
+  font-size: 11.5px;
+}
+
+@media (max-width: 767.98px) {
+  .page-subtitle {
+    font-size: 11.5px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+  }
+
+  .stat-meta {
+    font-size: 9px;
+  }
+
+  .filter-select {
+    font-size: 10.5px;
+  }
+
+  .task-card-title {
+    font-size: 13px;
+  }
+
+  .task-card-description {
+    font-size: 10.5px;
+  }
+
+  .filter-bar .results-count {
+    font-size: 10px;
+  }
+
+  .analytics-card-header p {
+    font-size: 9.5px;
+  }
+
+  .app-toast {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .page-subtitle {
+    font-size: 11.5px;
+  }
+
+  .stat-meta {
+    font-size: 9px;
+  }
+
+  .task-card-title {
+    font-size: 12.5px;
+  }
+
+  .agenda-task-copy strong {
+    font-size: 11px;
+  }
+
+  .side-card-action {
+    font-size: 10.5px;
+  }
+
+  .modal-subtitle {
+    font-size: 10.5px;
+  }
+
+  .selected-tag {
+    font-size: 9.5px;
+  }
+
+  .priority-badge {
+    font-size: 9.5px;
+  }
+}
